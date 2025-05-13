@@ -37,7 +37,7 @@ This project is utilizing pixi dependency manager. Every package and its version
 ### Train the model.
 
 1. Open train.sh script which is located inside the sumonlp/src/l2l/train/scripts/ folder and change the `paths.input_file` value, to the new json dataset that you've generated in STEP 2.
-2. At the same scirpt change the `paths.data_name` value, with the filename of the new dataset. This value will be used to check if the dataset has been already tokenized in the past, in order to skip doing it again.
+2. At the same script change the `paths.data_name` value, with the filename of the new dataset. This value will be used to check if the dataset has been already tokenized in the past, in order to skip doing it again.
 
 ### Create the vocabulary.db
 IF YOU TRAINED A MODEL ON THE **SAME** TRAINING DATA, THEN YOU CAN USE THE `vocabulary.db` CREATED FOR THE PREVIOUS ONE.
