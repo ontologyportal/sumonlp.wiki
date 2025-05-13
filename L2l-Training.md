@@ -10,7 +10,7 @@ This project is utilizing pixi dependency manager. Every package and its version
 2. Start a session on Hamming with a GPU. For example:
 
    `salloc -p genai --gres=gpu:1`
-3. While in the train folder, install the environment with the following command:
+3. While in the sumonlp/src/l2l/train folder, install the environment with the following command:
 
    `pixi install`
 
