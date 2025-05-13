@@ -27,13 +27,16 @@ This project is utilizing pixi dependency manager. Every package and its version
 
 1. Data must be in JSON format. Open the `scripts/txt_to_json.sh` file and change the paths for the english and logic sentences.
 2. Run the txt_to_json.sh script. The new json file will be saved in the path of the script.
-3. Move the dataset, to the folder you prefer. I recomend moving it into the /data folder for consistency.
+
+`sbatch $ONTOLOGYPORTAL_GIT/sumonlp/src/l2l/train/scripts/txt_to_json.sh`
+
+3. Move the dataset, to the folder you prefer. I recommend moving it into the /data folder for consistency.
 
 ## STEP 3: Change data paths for Training the model & Create the vocabulary DB.
 
 ### Train the model.
 
-1. Open train.sh script which is located inside the /scripts/ folder and change the `paths.input_file` value, to the new json dataset that you've generated in STEP 2.
+1. Open train.sh script which is located inside the sumonlp/src/l2l/train/scripts/ folder and change the `paths.input_file` value, to the new json dataset that you've generated in STEP 2.
 2. At the same scirpt change the `paths.data_name` value, with the filename of the new dataset. This value will be used to check if the dataset has been already tokenized in the past, in order to skip doing it again.
 
 ### Create the vocabulary.db
@@ -81,4 +84,4 @@ Check the model:
 - webdataset
 - scikit-learn
 
-More detais about the versions of each package you can find in the **pixi.toml**
+More details about the versions of each package you can find in the **pixi.toml**
