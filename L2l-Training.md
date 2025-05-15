@@ -28,7 +28,7 @@ This project is utilizing pixi dependency manager. Every package and its version
 1. Data must be in JSON format. Open the `scripts/txt_to_json.sh` file and change the paths for the english and logic sentences.
 2. Run the txt_to_json.sh script. The new json file will be saved in the path of the script.
 
-`sbatch $ONTOLOGYPORTAL_GIT/sumonlp/src/l2l/train/scripts/txt_to_json.sh`
+   `sbatch $ONTOLOGYPORTAL_GIT/sumonlp/src/l2l/train/scripts/txt_to_json.sh`
 
 3. Move the dataset, to the folder you prefer. I recommend moving it into the /data folder for consistency.
 
