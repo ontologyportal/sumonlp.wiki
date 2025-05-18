@@ -58,6 +58,8 @@ We will use the training data to create the Vocabulary.db.
 
 1. Run the train.sh script.
 
+   `sbatch $ONTOLOGYPORTAL_GIT/sumonlp/src/l2l/train/scripts/train.sh`
+
 ## STEP 6: Model Evaluation.
 
 Check the model:
